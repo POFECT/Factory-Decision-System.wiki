@@ -34,6 +34,28 @@ main → develop → front(back) → feat-b/deploy
 - [CHORE] : 빌드 업무 수정, 패키지 매니저 수정
 - [DEPLOY] : 배포 업무
 
+```markdown
+## PR Description :page_facing_up:
+
+### 목적
+
+- 무슨 이유로 코드를 변경했는지
+  
+### 주요 변경사항
+  
+- [x] 변경사항(1)
+- [x] 변경사항(2)
+- [x] 변경사항(3)
+  
+### 리뷰 요청 (없으면 삭제)
+
+- 어떤 부분에 리뷰어가 집중하면 좋을지
+  
+### 이슈 (없으면 삭제)
+  
+- 어떤 위험이나 장애가 발견됐는지
+```
+
 # Commit
 
 <aside>
@@ -44,15 +66,18 @@ main → develop → front(back) → feat-b/deploy
 ### 작성 규칙
 
 ```
-타입 제목
+[타입] 내용
+ex) [feat] 로그인 기능
 
-본문
+feat 새로운 기능 추가 구현
+chore 개발환경
+style UI/UX 개발
+fix 에러 수정
+refactor 코드 리팩토링
+docs 문서작성 ex 리드미
+update  이름 수정 또는 파일 삭제 등 전체에 적용되는 간단한 변경사항갱신 #125
+
 ```
 
 - 타입과 제목은 필수.
 - 본문은 선택. 영어 또는 한글로 작성
-- 아래 이모지 중 하나를 선택하여 타입에 작성
-- MR 규칙과 동일하되 깃모지 쓰기
-- 나중에 notion에 쓸 깃모지 정리하기
-    
-    [[Gitmoji의 이모지설명](https://www.notion.so/cd4ba702a2bb4dab8c3d4076a6854739?pvs=21)](https://www.notion.so/cd4ba702a2bb4dab8c3d4076a6854739?pvs=21)
