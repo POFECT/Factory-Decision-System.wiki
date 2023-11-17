@@ -21,7 +21,7 @@ main → develop → front(back) → feat-b/deploy
 - feat-파트/기능
 - **ex) feat-FE/login**
 
-## MR 규칙
+## PR 규칙
 
 - [FEATURE] : 새로운 기능 추가
 - [BUG] : 버그 수정
